@@ -1,0 +1,27 @@
+<!-- <!DOCTYPE html>
+<html>
+<body>
+
+<h1>{{ course.title }}</h1>
+
+<p>The hour is {{ course.hour }}</p>
+<p>phone: {{ course.phone }}</p>
+<p>joined_date: {{ course.joined_date }}</p>
+
+<p>Back to <a href="/course/">Courses</a></p>
+
+</body>
+</html> -->
+{% extends 'master.html' %}
+
+{% block title %}
+Details about {{ course.title }}
+{% endblock %}
+
+{% block content %}
+<h1>{{ course.title }}</h1>
+
+<p>Hours: {{ course.hour }}</p>
+
+<p><a href="/course/">Back to Courses</a></p>
+{% endblock %}

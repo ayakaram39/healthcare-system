@@ -1,0 +1,10 @@
+<p><a href="/">Home</a></p>
+<h1>members</h1>
+
+<ul>
+    {%for x in mymebers%}
+
+<p><a href="details/{{x.id}}">{{x.firstname}} {{x.lastname}}</a></p>
+ {% endfor %}
+</ul>
+{% endblock %}

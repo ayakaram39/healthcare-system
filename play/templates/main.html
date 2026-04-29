@@ -1,0 +1,32 @@
+<!-- <!DOCTYPE html>
+<html>
+<body>
+
+<h1>Courses</h1>
+<ul>
+{% for x in data %}
+    <li>
+        <a href="/details/{{ x.id }}">{{ x.title }} {{x.hour}}</a>
+    </li>
+{% endfor %}
+</ul>
+
+</body>
+</html> -->
+
+{% extends 'master.html' %}
+
+{% block title %}
+My tennis club
+{% endblock %}
+
+{% block content %}
+<p><a href="/">Home</a></p>
+<h1>Courses</h1>
+
+<ul>
+    {%for x in data%}
+
+<p><a href="details/{{x.id}}">{{x.title}} {{x.hour}}</a></p>
+</ul>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends 'master.html' %}
+
+{% block title %}
+Courses
+{% endblock %}
+
+{% block content %}
+<h1>Courses</h1>
+
+{% for course in courses %}
+    <p>
+        <a href="{% url 'details' course.id %}">
+            {{ course.title }}
+        </a>
+    </p>
+    <p>{{ course.hour }}</p>
+{% endfor %}
+
+{% endblock %}
